@@ -17,3 +17,14 @@ az login
 az group create --name D365MiddlewareTest --location westeurope
 az group deployment create -g D365MiddlewareTest --template-file D365MiddlewareDeploy.json --parameters D365MiddlewareDeploy.parameters.json
 ```
+
+### Validate the deployment
+The deployment should have created the following Azure resources:
+* Azure resource group
+* Azure Storage
+* Container: cont-input01
+* Queue: queue-input01
+* Tables: tableError, tableLog
+
+
+
